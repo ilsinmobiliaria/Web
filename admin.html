@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Akasa Inmobiliaria · Administración</title>
+<title>ILS Inmobiliaria · Administración</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -122,7 +122,7 @@ body::before{
   box-shadow:0 10px 25px rgba(0,0,0,.08);
 }
 
-.logo-box img{
+.ils-login-mark{font-family:Manrope,sans-serif;font-size:34px;font-weight:800;letter-spacing:.12em;color:#26382b;display:grid;place-items:center;width:100%;height:100%;background:linear-gradient(145deg,#e1d0ad,#a78b5f);}\n.logo-box img{
   width:100%;
   height:100%;
   object-fit:cover;
@@ -1035,9 +1035,9 @@ th{
 }
 
 /* =========================================================
-   BANNER AKASA + ANIMACIONES SUAVES
+   BANNER ILS + ANIMACIONES SUAVES
    ========================================================= */
-.akasa-hero-banner{
+.ils-hero-banner{
   position:relative;
   isolation:isolate;
   overflow:hidden;
@@ -1052,7 +1052,7 @@ th{
   box-shadow:0 22px 55px rgba(37,42,32,.20);
   animation:heroReveal .8s cubic-bezier(.2,.8,.2,1) both;
 }
-.akasa-hero-banner::before{
+.ils-hero-banner::before{
   content:"";
   position:absolute;inset:0;z-index:-1;
   background:linear-gradient(105deg,transparent 25%,rgba(255,255,255,.10) 48%,transparent 68%);
@@ -1084,7 +1084,7 @@ th{
 .stat-card:hover::after{transform:scaleX(1)}
 .btn:focus-visible,.nav-btn:focus-visible{outline:3px solid rgba(154,121,80,.55);outline-offset:3px}
 @media(max-width:650px){
-  .akasa-hero-banner{min-height:0;padding:25px 22px}
+  .ils-hero-banner{min-height:0;padding:25px 22px}
   .hero-decoration{right:-95px;opacity:.55}
   .hero-content{max-width:100%}
 }
@@ -1094,7 +1094,7 @@ th{
 
 
 /* =========================================================
-   REDISEÑO 2026 · AKASA MODERN EDITION
+   REDISEÑO 2026 · ILS MODERN EDITION
    ========================================================= */
 :root{
   --bg:#f3f1eb;--panel:rgba(255,255,255,.94);--panel-soft:rgba(255,255,255,.78);
@@ -1153,8 +1153,8 @@ body::before{background:linear-gradient(135deg,rgba(245,244,238,.89),rgba(234,23
 .modern-status{display:flex;align-items:center;gap:9px;padding:10px 13px;background:rgba(255,255,255,.75);border:1px solid rgba(49,74,57,.09);border-radius:999px;font-size:11px;box-shadow:0 5px 18px rgba(35,48,37,.035);}
 .modern-status svg{width:15px;height:15px;color:#58725b;}
 .status-divider{height:17px;width:1px;background:rgba(37,53,42,.13);}
-.akasa-hero-banner{min-height:285px;padding:clamp(25px,4vw,48px);border-radius:28px;background:linear-gradient(90deg,rgba(21,37,27,.96) 0%,rgba(31,50,37,.88) 47%,rgba(32,48,36,.25) 100%),url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85") center 52%/cover no-repeat;box-shadow:0 24px 65px rgba(30,46,34,.18);}
-.akasa-hero-banner::after{content:"";position:absolute;inset:0;z-index:-1;border:1px solid rgba(255,255,255,.16);border-radius:inherit;pointer-events:none;}
+.ils-hero-banner{min-height:285px;padding:clamp(25px,4vw,48px);border-radius:28px;background:linear-gradient(90deg,rgba(21,37,27,.96) 0%,rgba(31,50,37,.88) 47%,rgba(32,48,36,.25) 100%),url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85") center 52%/cover no-repeat;box-shadow:0 24px 65px rgba(30,46,34,.18);}
+.ils-hero-banner::after{content:"";position:absolute;inset:0;z-index:-1;border:1px solid rgba(255,255,255,.16);border-radius:inherit;pointer-events:none;}
 .hero-content{max-width:620px;}
 .hero-kicker{font-size:10px;letter-spacing:.2em;}
 .hero-content h2{font-size:clamp(28px,3.2vw,43px);max-width:610px;}
@@ -1174,11 +1174,11 @@ body::before{background:linear-gradient(135deg,rgba(245,244,238,.89),rgba(234,23
 input,select,textarea{transition:border-color .2s,box-shadow .2s,background .2s;}
 input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!important;box-shadow:0 0 0 4px rgba(72,102,83,.09)!important;outline:none;}
 @media(max-width:1000px){.app-shell{grid-template-columns:238px minmax(0,1fr)}.sidebar{padding-left:13px;padding-right:13px}.sidebar-bottom{left:13px;right:13px}.main{padding:23px 18px}.sidebar-resource{padding:13px 11px}}
-@media(max-width:800px){.app-shell{grid-template-columns:1fr}.sidebar{position:relative;height:auto;overflow:visible;padding:14px 14px 12px}.sidebar::before{display:none}.sidebar-brand{padding:2px 6px 14px;margin-bottom:12px}.sidebar-profile,.nav-caption,.sidebar-resource,.sidebar-footer-links,.sidebar-version{display:none}.main-navigation{display:flex;gap:5px;overflow-x:auto;padding-bottom:2px}.nav-btn{flex:0 0 auto;width:auto;min-width:fit-content;padding:7px 10px;gap:8px;border-radius:12px}.nav-icon{width:29px;height:29px;flex-basis:29px}.nav-label{text-align:left}.nav-chevron{display:none}.sidebar-bottom{margin-top:8px;left:auto;right:auto;bottom:auto}.logout-btn{width:auto!important;margin:0!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:12px!important;padding:8px 10px!important}.logout-btn .nav-label{display:inline}.main{padding:17px 13px}.topbar{gap:12px}.modern-status{padding:8px 10px}.akasa-hero-banner{min-height:280px;padding:27px 23px;background-position:60% center}.hero-decoration{right:-90px}.stats{gap:12px}}
+@media(max-width:800px){.app-shell{grid-template-columns:1fr}.sidebar{position:relative;height:auto;overflow:visible;padding:14px 14px 12px}.sidebar::before{display:none}.sidebar-brand{padding:2px 6px 14px;margin-bottom:12px}.sidebar-profile,.nav-caption,.sidebar-resource,.sidebar-footer-links,.sidebar-version{display:none}.main-navigation{display:flex;gap:5px;overflow-x:auto;padding-bottom:2px}.nav-btn{flex:0 0 auto;width:auto;min-width:fit-content;padding:7px 10px;gap:8px;border-radius:12px}.nav-icon{width:29px;height:29px;flex-basis:29px}.nav-label{text-align:left}.nav-chevron{display:none}.sidebar-bottom{margin-top:8px;left:auto;right:auto;bottom:auto}.logout-btn{width:auto!important;margin:0!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:12px!important;padding:8px 10px!important}.logout-btn .nav-label{display:inline}.main{padding:17px 13px}.topbar{gap:12px}.modern-status{padding:8px 10px}.ils-hero-banner{min-height:280px;padding:27px 23px;background-position:60% center}.hero-decoration{right:-90px}.stats{gap:12px}}
 @media(max-width:470px){.brand-copy strong{font-size:19px}.brand-emblem{width:38px;height:38px}.topbar h1{font-size:25px}.modern-status{font-size:10px}.modern-status .status-divider,.modern-status svg{display:none}.hero-content h2{font-size:28px}.hero-actions{gap:13px}.hero-link{font-size:10px}.stats{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){.sidebar-profile-image,.nav-btn,.stat-card,.hero-link{transition:none!important}}
 
-</style>
+#rentalFields{grid-template-columns:1fr 1fr}\n#propertyTarget{font-weight:700}\n@media(max-width:600px){#rentalFields{grid-template-columns:1fr}}\n</style>
 </head>
 
 <body>
@@ -1192,10 +1192,10 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
   <div class="login-card">
 
     <div class="logo-box">
-      <img src="akasa.logotipo.svg" alt="Akasa Inmobiliaria">
+      <div class="ils-login-mark">ILS</div>
     </div>
 
-    <h1>Akasa Inmobiliaria</h1>
+    <h1>ILS Inmobiliaria</h1>
 
     <div class="subtitle">
       Panel de administración
@@ -1262,8 +1262,8 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
       <div class="sidebar-brand">
         <div class="brand-emblem"><i data-lucide="house"></i></div>
         <div class="brand-copy">
-          <strong>AKASA<span class="brand-dot">.</span></strong>
-          <span>REAL ESTATE · ADMIN</span>
+          <strong>ILS<span class="brand-dot">.</span></strong>
+          <span>INMOBILIARIA · ADMIN</span>
         </div>
       </div>
 
@@ -1298,7 +1298,7 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
         <button id="logoutBtn" class="nav-btn logout-btn">
           <span class="nav-icon"><i data-lucide="log-out"></i></span><span class="nav-label">Cerrar sesión</span>
         </button>
-        <div class="sidebar-version"><span class="version-dot"></span> Sistema Akasa <span>•</span> Privado</div>
+        <div class="sidebar-version"><span class="version-dot"></span> Sistema ILS <span>•</span> Privado</div>
       </div>
 
     </aside>
@@ -1315,7 +1315,7 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
           </h1>
 
           <p>
-            Administración privada de Akasa Inmobiliaria
+            Administración privada de ILS Inmobiliaria
           </p>
 
         </div>
@@ -1337,10 +1337,10 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
         class="page-section"
       >
 
-          <div class="akasa-hero-banner">
+          <div class="ils-hero-banner">
             <div class="hero-glow"></div>
             <div class="hero-content">
-              <span class="hero-kicker"><i data-lucide="sparkles"></i> AKASA INMOBILIARIA</span>
+              <span class="hero-kicker"><i data-lucide="sparkles"></i> ILS INMOBILIARIA</span>
               <h2>Tu espacio para gestionar propiedades extraordinarias.</h2>
               <p>Organiza tus anuncios, actualiza la información y mantén tu catálogo al día.</p>
               <div class="hero-actions"><button class="btn hero-button" onclick="openPropertyModal()"><i data-lucide="plus"></i> Añadir propiedad</button><a class="hero-link" href="https://unsplash.com/s/photos/luxurious-house" target="_blank" rel="noopener noreferrer"><i data-lucide="images"></i> Inspiración visual <i data-lucide="arrow-up-right"></i></a></div>
@@ -1435,14 +1435,6 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
 
           </div>
 
-          <div class="profile-mini">
-            <img src="gisel.jpg" alt="Gisel Cantillo Becerra">
-            <div>
-              <strong>Gisel Cantillo Becerra</strong>
-              <span>Gestión y dirección · Akasa Inmobiliaria</span>
-            </div>
-          </div>
-
         </div>
 
       </section>
@@ -1474,7 +1466,7 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
 
               <p class="section-description">
                 Crea, edita, publica y administra
-                las propiedades de Akasa.
+                las propiedades de ILS Inmobiliaria.
               </p>
 
             </div>
@@ -1713,16 +1705,33 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
 
     <form id="propertyForm">
 
-      <input
-        type="hidden"
-        id="propertyId"
-      >
-
+      <input type="hidden" id="propertyId">
+      <div class="form-group">
+        <label for="propertyTarget">Publicar en</label>
+        <select id="propertyTarget">
+          <option value="properties">Compra-venta</option>
+          <option value="alquileres">Alquileres</option>
+        </select>
+        <small style="display:block;color:#716d66;margin-top:6px">Elige el catálogo donde se guardará esta propiedad.</small>
+      </div>
+      <div id="rentalFields" class="form-grid" style="display:none;margin-bottom:16px">
+        <div><label for="propertyCode">Código de alquiler</label><input id="propertyCode" placeholder="Ej. ILS-A001"></div>
+        <div><label for="propertyCurrency">Moneda</label><select id="propertyCurrency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="CUP">CUP</option></select></div>
+        <div><label for="propertyProvince">Provincia</label><input id="propertyProvince" placeholder="La Habana"></div>
+        <div><label for="propertyMunicipality">Municipio</label><input id="propertyMunicipality" placeholder="Playa"></div>
+        <div class="full-width"><label for="propertyAddress">Dirección</label><input id="propertyAddress" placeholder="Calle, número, reparto..."></div>
+        <div><label for="propertyBedrooms">Habitaciones</label><input id="propertyBedrooms" type="number" min="0" step="1" value="0"></div>
+        <div><label for="propertyBathrooms">Baños</label><input id="propertyBathrooms" type="number" min="0" step="1" value="0"></div>
+        <div class="full-width">
+          <label>Estado del alquiler</label>
+          <div class="check-row"><input id="rentalPublished" type="checkbox" checked><span>Publicar este alquiler en la web</span></div>
+        </div>
+      </div>
       <div class="form-grid">
 
         <div>
 
-          <label>
+          <label for="propertyTitle">
             Título
           </label>
 
@@ -1759,7 +1768,7 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
         </div>
 
 
-        <div>
+        <div id="saleLocationField">
 
           <label>
             Ubicación
@@ -1773,7 +1782,7 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
         </div>
 
 
-        <div>
+        <div id="saleClientField">
 
           <label>
             Cliente / vendedor
@@ -1803,7 +1812,7 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
         </div>
 
 
-        <div class="full-width">
+        <div class="full-width" id="saleHistoryField">
 
           <label>
             Historia
@@ -1816,7 +1825,7 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
         </div>
 
 
-        <div class="full-width">
+        <div class="full-width" id="saleTagsField">
 
           <label>
             Tags
@@ -1834,7 +1843,7 @@ input:focus,select:focus,textarea:focus{border-color:rgba(72,102,83,.55)!importa
         </div>
 
 
-        <div class="full-width">
+        <div class="full-width" id="saleStatusField">
 
           <label>
             Estado
@@ -2170,6 +2179,8 @@ document.addEventListener(
         "change",
         previewSelectedImages
       );
+
+    document.getElementById("propertyTarget").addEventListener("change", updatePropertyTargetFields);
 
     setupUploadZones();
     lucide.createIcons();
@@ -2566,38 +2577,37 @@ function normalizePropertyRecord(property){
 }
 
 async function loadProperties(){
+  const [saleResult,rentalResult]=await Promise.all([
+    db.from("properties").select("*").order("created_at",{ascending:false}),
+    db.from("alquileres").select("*").order("created_at",{ascending:false})
+  ]);
 
-  const {
-    data,
-    error
-  } =
-    await db
-      .from("properties")
-      .select("*")
-      .order(
-        "created_at",
-        {
-          ascending:false
-        }
-      );
-
-
-  if(error){
-
-    console.error(error);
-
-    toast(
-      "No se pudieron cargar las propiedades."
-    );
-
-    return;
-
+  if(saleResult.error){
+    console.error("Error cargando compra-venta:",saleResult.error);
+    toast("No se pudieron cargar las propiedades de compra-venta.");
+  }
+  if(rentalResult.error){
+    console.error("Error cargando alquileres:",rentalResult.error);
+    toast("No se pudieron cargar los alquileres. Comprueba que exista la tabla alquileres y sus permisos.");
   }
 
-
-  properties =
-    (data || []).map(normalizePropertyRecord);
-
+  const sales=(saleResult.data||[]).map(row=>({...normalizePropertyRecord(row),_sourceTable:"properties",_kind:"sale"}));
+  const rentals=(rentalResult.data||[]).map(row=>({
+    ...row,
+    title:row.nombre||"",
+    price:row.precio,
+    location:[row.municipio,row.provincia,row.direccion].filter(Boolean).join(", ")||"",
+    description:row.descripcion||"",
+    history:"",
+    tags:[],
+    images:normalizeList(row.fotos),
+    published:row.estado==="disponible",
+    sold:false,
+    cliente_id:null,
+    _sourceTable:"alquileres",
+    _kind:"rental"
+  }));
+  properties=[...sales,...rentals];
 }
 
 
@@ -3061,11 +3071,9 @@ function renderProperties(){
 
                 <div class="property-title">
 
-                  ${escapeHTML(
-                    property.title ||
-                    "Sin título"
-                  )}
-
+                  ${escapeHTML(property.title || "Sin título")}
+                  <span class="badge" style="margin-left:6px;background:${property._kind==="rental"?"#e8e2f4":"#e4eadf"};color:#435443">${property._kind==="rental"?"ALQUILER":"COMPRA-VENTA"}</span>
+                  ${property._kind==="rental"&&property.codigo?`<span class="property-location">${escapeHTML(property.codigo)}</span>`:""}
                 </div>
 
                 <div class="property-location">
@@ -3084,9 +3092,9 @@ function renderProperties(){
 
               <td>
 
-                ${formatPrice(
-                  property.price
-                )}
+                ${property._kind==="rental"
+                  ? formatPrice(property.price).replace(/ USD$/," "+(property.moneda||"USD"))
+                  : formatPrice(property.price)}
 
               </td>
 
@@ -3096,7 +3104,9 @@ function renderProperties(){
                 <div class="tags">
 
                   ${
-                    tags.length
+                    property._kind==="rental"
+                    ? `<span class="tag">${Number(property.habitaciones)||0} hab.</span><span class="tag">${Number(property.banos)||0} baños</span>`
+                    : tags.length
 
                     ? tags
                         .map(
@@ -3169,6 +3179,7 @@ function renderProperties(){
                     type="button"
                     class="btn btn-small btn-light edit-property-btn"
                     data-id="${escapeAttribute(property.id)}"
+                    data-source="${property._sourceTable}"
                   >
                     Editar
                   </button>
@@ -3182,6 +3193,7 @@ function renderProperties(){
                         : "btn-green"
                     } publish-property-btn"
                     data-id="${escapeAttribute(property.id)}"
+                    data-source="${property._sourceTable}"
                     data-value="${!property.published}"
                   >
 
@@ -3198,6 +3210,7 @@ function renderProperties(){
                     type="button"
                     class="btn btn-small btn-danger delete-property-btn"
                     data-id="${escapeAttribute(property.id)}"
+                    data-source="${property._sourceTable}"
                   >
                     Eliminar
                   </button>
@@ -3234,7 +3247,7 @@ function renderProperties(){
               button.dataset.id;
 
 
-            editProperty(id);
+            editProperty(id,button.dataset.source || "properties");
 
           }
         );
@@ -3265,7 +3278,8 @@ function renderProperties(){
 
             togglePublished(
               id,
-              value
+              value,
+              button.dataset.source || "properties"
             );
 
           }
@@ -3290,7 +3304,7 @@ function renderProperties(){
               button.dataset.id;
 
 
-            deleteProperty(id);
+            deleteProperty(id,button.dataset.source || "properties");
 
           }
         );
@@ -3305,6 +3319,25 @@ function renderProperties(){
    NUEVA PROPIEDAD
    ========================================================= */
 
+function updatePropertyTargetFields(){
+  const isRental=document.getElementById("propertyTarget").value==="alquileres";
+  const rentalFields=document.getElementById("rentalFields");
+  if(rentalFields) rentalFields.style.display=isRental?"grid":"none";
+  ["saleLocationField","saleClientField","saleHistoryField","saleTagsField","saleStatusField"].forEach(id=>{
+    const el=document.getElementById(id);
+    if(el) el.style.display=isRental?"none":"";
+  });
+  const titleLabel=document.querySelector('label[for="propertyTitle"]');
+  if(titleLabel) titleLabel.textContent=isRental?"Nombre del alquiler":"Título";
+  const priceInput=document.getElementById("propertyPrice");
+  if(priceInput){
+    priceInput.required=!isRental;
+    priceInput.type=isRental?"number":"text";
+    if(isRental) priceInput.step="0.01"; else priceInput.removeAttribute("step");
+    priceInput.placeholder=isRental?"Ej. 500":"45000 o Consultar precio";
+  }
+}
+
 function openPropertyModal(){
 
   currentEditingProperty =
@@ -3314,6 +3347,15 @@ function openPropertyModal(){
   currentImages =
     [];
 
+  const targetSelect=document.getElementById("propertyTarget");
+  targetSelect.disabled=false;
+  targetSelect.value="properties";
+  ["propertyCode","propertyProvince","propertyMunicipality","propertyAddress"].forEach(id=>document.getElementById(id).value="");
+  document.getElementById("propertyCurrency").value="USD";
+  document.getElementById("propertyBedrooms").value="0";
+  document.getElementById("propertyBathrooms").value="0";
+  document.getElementById("rentalPublished").checked=true;
+  updatePropertyTargetFields();
 
   document
     .getElementById(
@@ -3440,7 +3482,7 @@ function openPropertyModal(){
    EDITAR PROPIEDAD
    ========================================================= */
 
-function editProperty(id){
+function editProperty(id, sourceTable="properties"){
 
   console.log(
     "Editando propiedad:",
@@ -3450,7 +3492,7 @@ function editProperty(id){
 
   const property =
     properties.find(
-      p => String(p.id) === String(id)
+      p => String(p.id) === String(id) && p._sourceTable === sourceTable
     );
 
 
@@ -3473,6 +3515,18 @@ function editProperty(id){
   currentEditingProperty =
     property;
 
+  const targetSelect=document.getElementById("propertyTarget");
+  targetSelect.value=property._sourceTable || "properties";
+  targetSelect.disabled=true;
+  updatePropertyTargetFields();
+  document.getElementById("propertyCode").value=property.codigo || "";
+  document.getElementById("propertyCurrency").value=property.moneda || "USD";
+  document.getElementById("propertyProvince").value=property.provincia || "";
+  document.getElementById("propertyMunicipality").value=property.municipio || "";
+  document.getElementById("propertyAddress").value=property.direccion || "";
+  document.getElementById("propertyBedrooms").value=property.habitaciones ?? 0;
+  document.getElementById("propertyBathrooms").value=property.banos ?? 0;
+  document.getElementById("rentalPublished").checked=property.estado==="disponible";
 
   currentImages =
     normalizeList(property.images);
@@ -3610,261 +3664,77 @@ function editProperty(id){
    ========================================================= */
 
 async function saveProperty(event){
-
   event.preventDefault();
+  const button=event.submitter;
+  if(button){button.disabled=true;button.textContent="Guardando...";}
 
-
-  const button =
-    event.submitter;
-
-
-  if(button){
-
-    button.disabled =
-      true;
-
-    button.textContent =
-      "Guardando...";
-
-  }
-
-
-  const id =
-    document
-      .getElementById(
-        "propertyId"
-      )
-      .value;
-
-
-  const title =
-    document
-      .getElementById(
-        "propertyTitle"
-      )
-      .value
-      .trim();
-
-
-  const price =
-    document
-      .getElementById("propertyPrice")
-      .value
-      .trim();
-
-
-  const location =
-    document
-      .getElementById(
-        "propertyLocation"
-      )
-      .value
-      .trim();
-
-
-  const description =
-    document
-      .getElementById(
-        "propertyDescription"
-      )
-      .value
-      .trim();
-
-
-  const history =
-    document
-      .getElementById(
-        "propertyHistory"
-      )
-      .value
-      .trim();
-
-
-  const tags =
-    document
-      .getElementById(
-        "propertyTags"
-      )
-      .value
-      .split(",")
-      .map(
-        tag => tag.trim()
-      )
-      .filter(Boolean);
-
-
-  const published =
-    document
-      .getElementById(
-        "propertyPublished"
-      )
-      .checked;
-
-  const sold =
-    document
-      .getElementById(
-        "propertySold"
-      )
-      .checked;
-
-
-  const cliente_id =
-    document
-      .getElementById(
-        "propertyClient"
-      )
-      .value ||
-      null;
-
-
-  const files =
-    document
-      .getElementById(
-        "propertyImages"
-      )
-      .files;
-
-
-  let uploadedImages =
-    [];
-
+  const id=document.getElementById("propertyId").value;
+  const target=document.getElementById("propertyTarget").value;
+  const isRental=target==="alquileres";
+  const title=document.getElementById("propertyTitle").value.trim();
+  const priceRaw=document.getElementById("propertyPrice").value.trim();
+  const description=document.getElementById("propertyDescription").value.trim();
+  const files=document.getElementById("propertyImages").files;
 
   try{
-
+    if(!title) throw new Error("Escribe el nombre o título de la propiedad.");
     if(files.length){
-
-      uploadedImages =
-        await uploadImages(
-          files
-        );
-
-
-      currentImages =
-        [
-          ...currentImages,
-          ...uploadedImages
-        ];
-
+      const uploaded=await uploadImages(files);
+      currentImages=[...currentImages,...uploaded];
     }
 
-
-    const payload = {
-
-      title,
-
-      price:
-        price || null,
-
-      description,
-
-      location,
-
-      history,
-
-      published: published || sold,
-
-      sold,
-
-      tags,
-
-      images:
-        normalizeList(currentImages),
-
-      cliente_id
-
-    };
-
-
-    let error;
-
-
-    if(id){
-
-      const result =
-        await db
-          .from(
-            "properties"
-          )
-          .update(
-            payload
-          )
-          .eq(
-            "id",
-            id
-          );
-
-
-      error =
-        result.error;
-
+    let payload;
+    if(isRental){
+      const numericPrice=priceRaw===""?null:Number(priceRaw);
+      if(priceRaw!==""&&!Number.isFinite(numericPrice)) throw new Error("El precio del alquiler debe ser numérico o quedar vacío.");
+      payload={
+        codigo:document.getElementById("propertyCode").value.trim()||null,
+        nombre:title,
+        precio:numericPrice,
+        moneda:document.getElementById("propertyCurrency").value||"USD",
+        provincia:document.getElementById("propertyProvince").value.trim()||null,
+        municipio:document.getElementById("propertyMunicipality").value.trim()||null,
+        direccion:document.getElementById("propertyAddress").value.trim()||null,
+        descripcion,
+        habitaciones:Math.max(0,parseInt(document.getElementById("propertyBedrooms").value,10)||0),
+        banos:Math.max(0,parseInt(document.getElementById("propertyBathrooms").value,10)||0),
+        fotos:normalizeList(currentImages),
+        estado:document.getElementById("rentalPublished").checked?"disponible":"pausado"
+      };
     }else{
-
-      const result =
-        await db
-          .from(
-            "properties"
-          )
-          .insert(
-            payload
-          );
-
-
-      error =
-        result.error;
-
+      const history=document.getElementById("propertyHistory").value.trim();
+      const tags=document.getElementById("propertyTags").value.split(",").map(tag=>tag.trim()).filter(Boolean);
+      const published=document.getElementById("propertyPublished").checked;
+      const sold=document.getElementById("propertySold").checked;
+      const cliente_id=document.getElementById("propertyClient").value||null;
+      payload={
+        title,
+        price:priceRaw||null,
+        description,
+        location:document.getElementById("propertyLocation").value.trim(),
+        history,
+        published:published||sold,
+        sold,
+        tags,
+        images:normalizeList(currentImages),
+        cliente_id
+      };
     }
 
+    const result=id
+      ? await db.from(target).update(payload).eq("id",id)
+      : await db.from(target).insert(payload);
+    if(result.error) throw result.error;
 
-    if(error){
-
-      throw error;
-
-    }
-
-
-    toast(
-      id
-        ? "Propiedad actualizada."
-        : "Propiedad creada correctamente."
-    );
-
-
-    closeModal(
-      "propertyModal"
-    );
-
-
+    toast(id?"Propiedad actualizada.":"Propiedad creada correctamente.");
+    closeModal("propertyModal");
     await loadEverything();
-
   }catch(error){
-
-    console.error(
-      error
-    );
-
-
-    toast(
-      "No se pudo guardar la propiedad: " +
-      (
-        error.message ||
-        "Error desconocido"
-      )
-    );
-
+    console.error(error);
+    toast("No se pudo guardar la propiedad: "+(error.message||"Error desconocido"));
   }finally{
-
-    if(button){
-
-      button.disabled =
-        false;
-
-      button.textContent =
-        "Guardar propiedad";
-
-    }
-
+    if(button){button.disabled=false;button.textContent="Guardar propiedad";}
   }
-
 }
 
 
@@ -4378,54 +4248,14 @@ async function hydrateAdminStorageImages(
    PUBLICAR / DESPUBLICAR
    ========================================================= */
 
-async function togglePublished(
-  id,
-  value
-){
-
-  const {
-    error
-  } =
-    await db
-      .from(
-        "properties"
-      )
-      .update({
-        published:
-          value
-      })
-      .eq(
-        "id",
-        id
-      );
-
-
-  if(error){
-
-    console.error(
-      error
-    );
-
-
-    toast(
-      "No se pudo cambiar el estado."
-    );
-
-
-    return;
-
-  }
-
-
-  toast(
-    value
-      ? "Propiedad publicada."
-      : "Propiedad despublicada."
-  );
-
-
+async function togglePublished(id,value,sourceTable="properties"){
+  const query=sourceTable==="alquileres"
+    ? db.from("alquileres").update({estado:value?"disponible":"pausado"}).eq("id",id)
+    : db.from("properties").update({published:value}).eq("id",id);
+  const {error}=await query;
+  if(error){console.error(error);toast("No se pudo cambiar el estado: "+error.message);return;}
+  toast(value?"Propiedad publicada.":"Propiedad despublicada.");
   await loadEverything();
-
 }
 
 
@@ -4433,129 +4263,26 @@ async function togglePublished(
    ELIMINAR PROPIEDAD
    ========================================================= */
 
-async function deleteProperty(id){
-
-  const property =
-    properties.find(
-      p =>
-        String(p.id) ===
-        String(id)
-    );
-
-
-  if(!property){
-
-    return;
-
-  }
-
-
-  const confirmed =
-    confirm(
-      `
-        ¿Eliminar definitivamente
-        "${property.title}"?
-
-        También se eliminarán sus
-        fotografías del Storage.
-      `
-    );
-
-
-  if(!confirmed){
-
-    return;
-
-  }
-
-
+async function deleteProperty(id,sourceTable="properties"){
+  const property=properties.find(p=>String(p.id)===String(id)&&p._sourceTable===sourceTable);
+  if(!property) return;
+  const label=property.title||property.nombre||"esta propiedad";
+  if(!confirm(`¿Eliminar definitivamente "${label}"? También se intentarán eliminar sus fotografías del Storage.`)) return;
   try{
-
-    const images =
-      Array.isArray(
-        property.images
-      )
-        ? property.images
-        : [];
-
-
-    if(images.length){
-
-      const storagePaths =
-        images
-          .map(
-            image =>
-              normalizeStoragePath(
-                image,
-                "property"
-              )
-          )
-          .filter(Boolean);
-
-      if(storagePaths.length){
-        const {
-          error: storageError
-        } =
-          await db.storage
-            .from(
-              STORAGE_BUCKET
-            )
-            .remove(
-              storagePaths
-            );
-
-        if(storageError){
-          console.warn(
-            "No se pudieron eliminar todas las fotos:",
-            storageError
-          );
-        }
-      }
-
+    const images=normalizeList(sourceTable==="alquileres"?property.fotos:property.images);
+    const paths=images.map(image=>normalizeStoragePath(image,"property")).filter(Boolean);
+    if(paths.length){
+      const {error:storageError}=await db.storage.from(STORAGE_BUCKET).remove(paths);
+      if(storageError) console.warn("No se pudieron eliminar todas las fotos:",storageError);
     }
-
-
-    const {
-      error
-    } =
-      await db
-        .from(
-          "properties"
-        )
-        .delete()
-        .eq(
-          "id",
-          id
-        );
-
-
-    if(error){
-
-      throw error;
-
-    }
-
-
-    toast(
-      "Propiedad eliminada."
-    );
-
-
+    const {error}=await db.from(sourceTable).delete().eq("id",id);
+    if(error) throw error;
+    toast("Propiedad eliminada.");
     await loadEverything();
-
   }catch(error){
-
-    console.error(
-      error
-    );
-
-
-    toast(
-      "No se pudo eliminar la propiedad."
-    );
-
+    console.error(error);
+    toast("No se pudo eliminar la propiedad: "+(error.message||"Error desconocido"));
   }
-
 }
 
 
