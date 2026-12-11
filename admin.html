@@ -3695,7 +3695,7 @@ async function saveProperty(event){
         provincia:document.getElementById("propertyProvince").value.trim()||null,
         municipio:document.getElementById("propertyMunicipality").value.trim()||null,
         direccion:document.getElementById("propertyAddress").value.trim()||null,
-        descripcion,
+        descripcion:description,
         habitaciones:Math.max(0,parseInt(document.getElementById("propertyBedrooms").value,10)||0),
         banos:Math.max(0,parseInt(document.getElementById("propertyBathrooms").value,10)||0),
         fotos:normalizeList(currentImages),
