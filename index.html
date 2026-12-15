@@ -8,6 +8,18 @@
 
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
+<!-- Google Analytics 4 · ILS International Real Estate -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BL4V7ZT2VN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BL4V7ZT2VN');
+  window.ilsTrack = function(eventName, params){
+    if (typeof window.gtag === 'function') window.gtag('event', eventName, params || {});
+  };
+</script>
+
 
 
 <title>ILS International Real Estate | Compra y venta</title>
@@ -2737,7 +2749,7 @@ body.new-site:before{display:none} body.new-site:after{background:radial-gradien
 
 .search-box{padding:24px;background:#fff;border:1px solid #e7ebf1;border-radius:23px;box-shadow:0 16px 45px #1525410b}.search-topline{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-size:10px;letter-spacing:.12em;font-weight:900}.search-topline>span:first-child{display:flex;align-items:center;gap:8px}.search-topline svg{width:16px}.live-label{display:flex;align-items:center;gap:9px;color:#6b7b8e;letter-spacing:0}.live-label .pulse-dot{background:#7eb32c;box-shadow:0 0 0 5px #7eb32c1e}.search-grid{grid-template-columns:2fr 1fr 1fr auto;gap:13px}.field label{color:#7c8798;font-size:9px;letter-spacing:.13em}.field input,.field select{border:1px solid #e0e6ee;border-radius:12px;padding:13px;background:#f9fafc;color:var(--ink)}.field input:focus,.field select:focus{border-color:#9bbf44;box-shadow:0 0 0 3px #c8ff552a}.search-actions{display:flex;gap:8px;align-items:end}.search-actions .btn{height:46px}.filter-toggle{width:46px;height:46px;border:1px solid #e0e6ee;border-radius:12px;background:white;display:grid;place-items:center}.filter-toggle:hover{background:#f2f6e8}.advanced{border-color:#e7ebf1}.check{border-radius:10px;background:#f7f9fc;border-color:#e5eaf1;color:#4e5b6d}.check input{accent-color:#7d972b}
 
-.results-bar{margin:36px 0 20px;align-items:end}.count{display:block;font-size:19px;margin-top:5px}.sort{border-radius:11px;border-color:#e0e6ee;padding:11px 13px;color:#4e5b6d}.property-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.property-card{border:1px solid #e6eaf0;border-radius:20px;background:white;box-shadow:0 10px 28px #12213b08;transition:transform .35s,box-shadow .35s}.property-card:hover{transform:translateY(-8px);box-shadow:0 25px 55px #12213b18}.property-image{height:255px;background:#e5e9ed}.property-image:after{content:"↗";position:absolute;right:14px;bottom:14px;width:36px;height:36px;display:grid;place-items:center;background:var(--gold);color:var(--ink);border-radius:50%;font-size:20px;opacity:0;transform:translateY(6px);transition:.25s}.property-card:hover .property-image:after{opacity:1;transform:none}.badge{border-radius:8px;background:var(--gold);color:var(--ink);text-transform:uppercase;letter-spacing:.08em}.property-body{padding:22px}.property-code{color:#7d972b;letter-spacing:.14em}.property-body h3{font-family:"DM Sans",sans-serif;font-size:20px;font-weight:700;letter-spacing:-.035em}.location{color:#778296;min-height:35px}.price{font-size:22px;letter-spacing:-.04em}.chip{background:#f0f4e7;color:#5c6c36;border-radius:7px}.card-actions{grid-template-columns:1fr 48px}.card-actions .btn{border-radius:11px}.card-actions .btn-dark{background:var(--ink)}.wa-mini{background:#16845b}.loading-state{grid-column:1/-1;padding:70px;text-align:center;background:white;border-radius:20px;color:#6b7789}
+.results-bar{margin:36px 0 20px;align-items:end}.count{display:block;font-size:19px;margin-top:5px}.sort{border-radius:11px;border-color:#e0e6ee;padding:11px 13px;color:#4e5b6d}.property-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.property-card{border:1px solid #e6eaf0;border-radius:20px;background:white;box-shadow:0 10px 28px #12213b08;transition:transform .35s,box-shadow .35s}.property-card:hover{transform:translateY(-8px);box-shadow:0 25px 55px #12213b18}.property-image{height:255px;background:#e5e9ed}.property-image:after{content:"↗";position:absolute;right:14px;bottom:14px;width:36px;height:36px;display:grid;place-items:center;background:var(--gold);color:var(--ink);border-radius:50%;font-size:20px;opacity:0;transform:translateY(6px);transition:.25s}.property-card:hover .property-image:after{opacity:1;transform:none}.badge{border-radius:8px;background:var(--gold);color:var(--ink);text-transform:uppercase;letter-spacing:.08em}.property-body{padding:22px}.property-code{color:#7d972b;letter-spacing:.14em}.property-body h3{font-family:"DM Sans",sans-serif;font-size:20px;font-weight:700;letter-spacing:-.035em}.location{color:#778296;min-height:35px}.price{font-size:22px;letter-spacing:-.04em}.chip{background:#f0f4e7;color:#5c6c36;border-radius:7px}.card-actions{grid-template-columns:minmax(0,1fr) 44px 48px}.card-actions .btn{border-radius:11px}.card-actions .btn-dark{background:var(--ink)}.wa-mini{background:#16845b}.loading-state{grid-column:1/-1;padding:70px;text-align:center;background:white;border-radius:20px;color:#6b7789}
 
 .how-section{background:#eaf0df;padding:85px 0}.how-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.how-inner h2{font-size:clamp(36px,4vw,51px)}.how-steps article{display:grid;grid-template-columns:35px 1fr 35px;gap:15px;align-items:center;padding:22px 0;border-bottom:1px solid #d2ddc2}.how-steps article>span{font-size:11px;font-weight:900;color:#7b942e}.how-steps h3{margin:0 0 5px;font-size:17px}.how-steps p{margin:0;color:#657052;font-size:13px}.how-steps article>svg{color:#7b942e;width:23px}.new-footer{background:#101a2b;color:white;padding:42px 0 20px}.footer-main{display:flex;align-items:center;justify-content:space-between;gap:25px;padding-bottom:35px}.footer-brand{color:white}.footer-main>div strong{font-size:16px}.footer-main p{margin:5px 0 0;color:#9daabd;font-size:12px}.footer-link{background:var(--gold);color:var(--ink);padding:13px 17px;border-radius:11px;font-size:12px;font-weight:900}.footer-last{border-top:1px solid #ffffff1b;padding-top:18px;display:flex;justify-content:space-between;color:#8592a5;font-size:10px}.footer-last a{color:#d9e1eb}
 
@@ -2957,33 +2969,34 @@ body.new-site::after{
 
 .ils-socials>span{font-size:11px;color:#697789;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 
-.ils-ad-overlay{position:fixed;inset:0;z-index:1200;background:rgba(12,22,38,.64);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:18px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
-
-.ils-ad-overlay.show{opacity:1;visibility:visible}
-
-.ils-ad-box{position:relative;width:min(520px,100%);background:#fff;border-radius:24px;padding:28px;text-align:center;box-shadow:0 30px 100px #0005;transform:translateY(20px) scale(.97);transition:transform .35s}
-
-.ils-ad-overlay.show .ils-ad-box{transform:none}
-
-.ils-ad-close{position:absolute;right:12px;top:10px;border:0;background:#f1f2f4;color:#14263f;width:36px;height:36px;border-radius:50%;font-size:27px;line-height:1}
-
+/* Anuncio lateral fijo ILS: entra desde la derecha sin bloquear la navegación */
+.ils-ad-overlay{position:fixed;inset:0;z-index:1200;pointer-events:none;display:block;background:transparent;backdrop-filter:none;opacity:1;visibility:visible;padding:0}
+.ils-ad-box{position:fixed;right:22px;top:50%;width:min(360px,calc(100vw - 28px));max-height:calc(100vh - 40px);overflow:auto;transform:translate(125%,-50%);opacity:0;visibility:hidden;pointer-events:none;background:#fff;border:1px solid #e8e1d5;border-radius:20px;padding:24px 20px 20px;text-align:center;box-shadow:0 24px 70px rgba(0,0,0,.24);transition:transform .85s cubic-bezier(.16,1,.3,1),opacity .55s ease,visibility .55s}
+.ils-ad-overlay.show .ils-ad-box{transform:translate(0,-50%);opacity:1;visibility:visible;pointer-events:auto}
+.ils-ad-close{position:absolute;right:10px;top:10px;z-index:2;border:0;background:#f1f2f4;color:#14263f;width:36px;height:36px;border-radius:50%;font-size:27px;line-height:1;cursor:pointer;box-shadow:0 2px 8px #0001;transition:transform .2s,background .2s}
+.ils-ad-close:hover{transform:rotate(90deg);background:#e5e7eb}
 .ils-ad-tag{display:inline-block;color:#8b7040;font-size:10px;font-weight:900;letter-spacing:.18em}
-
-.ils-ad-box h2{font-size:clamp(24px,5vw,34px);margin:8px 25px 18px;color:#14263f}
-
-.ils-ad-link{display:block;position:relative;overflow:hidden;border-radius:15px;background:#f4f1eb}
-
-.ils-ad-link img{width:100%;height:230px;object-fit:cover}
-
+.ils-ad-box h2{font-size:clamp(22px,4vw,29px);margin:10px 24px 16px;color:#14263f}
+.ils-ad-link{display:block;position:relative;overflow:hidden;border-radius:13px;background:#f4f1eb}
+.ils-ad-link img{display:block;width:100%;height:auto;max-height:58vh;object-fit:contain;background:#f4f1eb}
 .ils-ad-link span{display:block;background:#14263f;color:white;padding:12px;font-size:13px;font-weight:800}
+.ils-ad-box p{font-size:11px;line-height:1.55;color:#778296;margin:13px 0 0}
+@media(max-width:600px){.ils-ad-box{right:12px;top:auto;bottom:12px;width:min(330px,calc(100vw - 24px));max-height:70vh;transform:translateX(120%);border-radius:17px;padding:21px 16px 16px}.ils-ad-overlay.show .ils-ad-box{transform:translateX(0)}.ils-ad-link img{max-height:38vh}}
+@media(prefers-reduced-motion:reduce){.ils-ad-box{transition:none}}
 
-.ils-ad-box p{font-size:11px;color:#778296;margin:13px 0 0}
-
-@media(max-width:760px){.ils-contact-inner{grid-template-columns:1fr;gap:22px}.ils-contact{padding:60px 0}.ils-ad-box{padding:23px 18px}.ils-ad-link img{height:190px}}
-
-@media(prefers-reduced-motion:reduce){.ils-ad-overlay,.ils-ad-box{transition:none}}
-
-
+/* Botones para compartir enlaces individuales de propiedades */
+.ils-share-property{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid #d9d4ca;background:#fff;color:#292724;border-radius:10px;padding:10px 13px;font:600 13px 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.ils-share-property:hover{background:#f7f3ec;border-color:#b99a69;transform:translateY(-1px)}
+.card-actions .ils-share-property{width:46px;min-width:46px;padding:10px 0}
+.ils-share-property svg{width:17px;height:17px}
+.ils-advertise-section{padding:64px 20px;background:#f7f5f0;border-top:1px solid #e9e3d8;border-bottom:1px solid #e9e3d8}
+.ils-advertise-inner{max-width:980px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.ils-advertise-copy span{font-size:10px;letter-spacing:.2em;font-weight:800;color:#9a7447}
+.ils-advertise-copy h2{font:500 clamp(27px,4vw,42px)/1.12 'Playfair Display',serif;color:#342b27;margin:10px 0}
+.ils-advertise-copy p{color:#746b64;max-width:570px;margin:0;line-height:1.65}
+.ils-advertise-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;background:#188b58;color:#fff;text-decoration:none;padding:15px 20px;border-radius:6px;font-weight:700;box-shadow:0 8px 22px #188b5825;transition:transform .2s,box-shadow .2s}
+.ils-advertise-cta:hover{transform:translateY(-2px);box-shadow:0 12px 28px #188b5835}
+@media(max-width:700px){.ils-advertise-inner{align-items:flex-start;flex-direction:column}.ils-advertise-cta{white-space:normal;width:100%}}
 
 /* Bienvenida inteligente para nuevos visitantes */
 
@@ -3717,6 +3730,15 @@ body.new-site::before{background:linear-gradient(rgba(246,244,239,.88),rgba(246,
 @media(prefers-reduced-motion:reduce){.ils-market-card,.ils-international-hero *{animation:none!important;transition:none!important}}
 </style>
 
+
+<style id="ils-final-share-layout">
+#propertyGrid .card-actions{grid-template-columns:minmax(0,1fr) 43px 43px!important;gap:7px!important}
+#propertyGrid .card-actions .ils-share-property{width:43px!important;min-width:43px!important;min-height:42px!important;padding:0!important;border:1px solid #ddd!important;border-radius:9px!important;background:#fff!important;color:#333!important}
+#propertyGrid .card-actions .ils-share-property:hover{background:#f5f5f5!important;border-color:#b99a69!important}
+#propertyGrid .card-actions .wa-mini{width:43px!important;min-width:43px!important}
+#ilsModalShare{display:inline-flex;align-items:center;gap:8px;margin:8px 0 12px}
+@media(max-width:480px){#propertyGrid .card-actions{grid-template-columns:minmax(0,1fr) 46px 46px!important}#propertyGrid .card-actions .ils-share-property,#propertyGrid .card-actions .wa-mini{width:46px!important;min-width:46px!important}}
+</style>
 </head>
 
 
@@ -4005,6 +4027,19 @@ body.new-site::before{background:linear-gradient(rgba(246,244,239,.88),rgba(246,
     <div class="ils-community-footerline"><span>UNA COMUNIDAD · MUCHAS POSIBILIDADES</span><div><i data-lucide="heart"></i> Gracias por ser parte de ILS</div></div>
   </div>
 </section>
+<section class="ils-advertise-section" id="anunciate-en-ils" aria-labelledby="ilsAdvertiseTitle">
+  <div class="ils-advertise-inner">
+    <div class="ils-advertise-copy">
+      <span>PUBLICIDAD · ILS INTERNATIONAL REAL ESTATE</span>
+      <h2 id="ilsAdvertiseTitle">¿Quieres poner un anuncio en nuestra página?</h2>
+      <p>Promociona tu negocio o servicio ante las personas que visitan ILS. Escríbenos por WhatsApp y te contamos cómo anunciarte.</p>
+    </div>
+    <a class="ils-advertise-cta" href="https://wa.me/5356939025?text=Quiero%20poner%20un%20anuncio%20en%20su%20pagina" target="_blank" rel="noopener" data-ils-advertiser-contact>
+      <i data-lucide="message-circle"></i> Escríbenos por WhatsApp
+    </a>
+  </div>
+</section>
+
 <footer class="new-footer ils-footer-premium"><div class="container footer-main"><a class="brand footer-brand" href="#inicio"><img class="ils-logo" src="Black Monoline Real Estate Logo.png" alt="ILS Inmobiliaria Real Estate"><span class="brand-name">ILS <span>INTERNATIONAL REAL ESTATE</span></span></a><div><strong>Propiedades extraordinarias. Oportunidades sin fronteras.</strong><p>Cuba · Punta Cana</p></div><a href="#contacto" class="footer-link">Contactar <i data-lucide="arrow-up-right"></i></a></div><div class="container footer-last"><span>© <span id="year"></span> · ILS International Real Estate</span><a href="admin.html">Acceso administrativo ↗</a></div></footer>
 
 <!-- MODAL -->
@@ -4098,6 +4133,7 @@ Hablar sobre esta propiedad
 
 </a>
 <button type="button" class="btn btn-light ils-modal-favorite" id="ilsModalFavorite"><i data-lucide="heart"></i> Guardar en favoritos</button>
+<button type="button" class="ils-share-property" id="ilsModalShare"><i data-lucide="share-2"></i> Copiar enlace de esta propiedad</button>
 
 </div>
 
@@ -4122,7 +4158,7 @@ Hablar sobre esta propiedad
 
 <div class="ils-ad-overlay" id="ilsAdOverlay" aria-hidden="true">
 
-  <div class="ils-ad-box" role="dialog" aria-modal="true" aria-labelledby="ilsAdTitle">
+  <aside class="ils-ad-box" role="complementary" aria-label="Anuncio publicitario ILS">
 
     <button class="ils-ad-close" id="ilsAdClose" aria-label="Cerrar anuncio">×</button>
 
@@ -4142,7 +4178,7 @@ Hablar sobre esta propiedad
 
     <p>Este es un GIF provisional. Puedes cambiar la imagen y el enlace cuando tengas tu anuncio definitivo.</p>
 
-  </div>
+  </aside>
 
 </div>
 
@@ -5326,6 +5362,7 @@ async function loadProperties(){
 
 
   renderProperties(filteredProperties);
+  openSharedPropertyFromUrl();
 
 
 
@@ -5534,9 +5571,11 @@ function ilsBuildPropertyCard(p,index){
       <div class="property-price-row"><div><span class="property-price-label">PRECIO</span><div class="price">${esc(displayPrice(p))}</div></div><span class="property-price-mark"><i data-lucide="badge-dollar-sign"></i></span></div>
       ${p.tags&&p.tags.length?`<div class="chips" aria-label="Características">${p.tags.slice(0,3).map(tag=>`<span class="chip"><i data-lucide="check"></i>${esc(tag)}</span>`).join('')}</div>`:''}
       <div class="card-actions"><button class="btn btn-dark view-btn" type="button"><span>Explorar propiedad</span><i data-lucide="arrow-up-right"></i></button>
+      <button class="ils-share-property" type="button" data-share-property aria-label="Copiar enlace de esta propiedad" title="Compartir propiedad"><i data-lucide="share-2"></i></button>
       <a class="btn wa-mini" target="_blank" rel="noopener" href="${waUrl(p)}" aria-label="Consultar esta propiedad por WhatsApp" title="Consultar por WhatsApp"><i data-lucide="message-circle"></i></a></div>
     </div>`;
   card.querySelector('.view-btn').addEventListener('click',()=>openProperty(p));
+  card.querySelector('[data-share-property]')?.addEventListener('click',()=>copyPropertyLink(p));
   card.querySelector('[data-favorite-id]')?.addEventListener('click',event=>{event.stopPropagation();toggleFavorite(p);});
   return card;
 }
@@ -5655,9 +5694,39 @@ Quiero recibir más información.`;
 
 
 
-function openProperty(p){
+function propertyShareUrl(p){
+  const url=new URL(window.location.href);
+  url.hash='property='+encodeURIComponent(String(p.id));
+  return url.toString();
+}
 
+async function copyPropertyLink(p){
+  const url=propertyShareUrl(p);
+  try{
+    if(navigator.clipboard && window.isSecureContext){await navigator.clipboard.writeText(url);}
+    else{
+      const field=document.createElement('textarea');field.value=url;field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.select();
+      const ok=document.execCommand('copy');field.remove();if(!ok)throw new Error('No se pudo copiar');
+    }
+    if(window.ilsTrack)window.ilsTrack('property_share',{property_id:String(p.id),property_name:p.title||'',property_code:p.code||''});
+    if(typeof toast==='function')toast('Enlace de la propiedad copiado');
+    else alert('Enlace copiado: '+url);
+  }catch(error){console.error(error);prompt('Copia el enlace de esta propiedad:',url);}
+}
 
+function openSharedPropertyFromUrl(){
+  const match=window.location.hash.match(/^#property=(.+)$/);
+  if(!match||!properties.length)return;
+  let id;try{id=decodeURIComponent(match[1]);}catch(_){id=match[1];}
+  const property=properties.find(item=>String(item.id)===String(id));
+  if(property)openProperty(property,true);
+}
+window.addEventListener('hashchange',()=>{if(window.location.hash.startsWith('#property='))openSharedPropertyFromUrl();});
+
+function openProperty(p,fromSharedLink=false){
+
+  if(!fromSharedLink){const url=new URL(window.location.href);url.hash='property='+encodeURIComponent(String(p.id));history.replaceState(null,'',url.toString());}
+  if(window.ilsTrack)window.ilsTrack('property_view',{property_id:String(p.id),property_name:p.title||'',property_code:p.code||''});
 
   currentProperty =
 
@@ -5812,6 +5881,7 @@ function updateModal(){
   $('#modalFacts').innerHTML=facts.map(f=>`<div class="ils-fact"><span>${f.icon}</span><div><b>${esc(f.value)}</b><small>${esc(f.label)}</small></div></div>`).join('');
   $('#modalFacts').hidden=!facts.length;
   $('#modalWhatsApp').href=waUrl(p);
+  const shareButton=$('#ilsModalShare');if(shareButton)shareButton.onclick=()=>copyPropertyLink(p);
   const favButton=$('#ilsModalFavorite');
   if(favButton){favButton.innerHTML=`<i data-lucide="heart"></i> ${isFavorite(p)?'Quitar de favoritos':'Guardar en favoritos'}`;favButton.classList.toggle('is-favorite',isFavorite(p));favButton.onclick=()=>toggleFavorite(p);}
   renderSimilarProperties(p);
@@ -5822,7 +5892,7 @@ function updateModal(){
 
 function closeModal(){
 
-
+  if(window.location.hash.startsWith('#property=')){const cleanUrl=new URL(window.location.href);cleanUrl.hash='';history.replaceState(null,'',cleanUrl.toString());}
 
   $("#propertyModal")
 
@@ -7022,55 +7092,33 @@ document.addEventListener(
 <script>
 
 (function(){
-
-  const overlay = document.getElementById('ilsAdOverlay');
-
-  const close = document.getElementById('ilsAdClose');
-
-  if(!overlay || !close) return;
-
-  let timer;
-
+  const overlay=document.getElementById('ilsAdOverlay');
+  const close=document.getElementById('ilsAdClose');
+  const adLink=document.getElementById('ilsAdLink');
+  if(!overlay||!close)return;
+  let timer=null;
+  let visible=false;
   function showAd(){
-
+    if(visible)return;
+    visible=true;
     overlay.classList.add('show');
-
     overlay.setAttribute('aria-hidden','false');
-
+    if(window.ilsTrack)window.ilsTrack('ad_impression',{ad_location:'right_side'});
   }
-
   function hideAd(){
-
+    if(!visible)return;
+    visible=false;
     overlay.classList.remove('show');
-
     overlay.setAttribute('aria-hidden','true');
-
+    if(window.ilsTrack)window.ilsTrack('ad_close',{ad_location:'right_side'});
     clearTimeout(timer);
-
-    timer = setTimeout(showAd, 60000);
-
+    timer=setTimeout(showAd,60000);
   }
-
-  close.addEventListener('click', hideAd);
-
-  overlay.addEventListener('click', function(event){
-
-    if(event.target === overlay) hideAd();
-
-  });
-
-  document.addEventListener('keydown', function(event){
-
-    if(event.key === 'Escape' && overlay.classList.contains('show')) hideAd();
-
-  });
-
-  // Primer anuncio tras un minuto; luego vuelve a aparecer un minuto después de cerrarlo.
-
-  timer = setTimeout(showAd, 60000);
-
+  close.addEventListener('click',hideAd);
+  if(adLink)adLink.addEventListener('click',()=>{if(window.ilsTrack)window.ilsTrack('ad_click',{ad_location:'right_side',ad_url:adLink.href});});
+  // Primer anuncio a los 60 segundos; vuelve a mostrarse 60 segundos después de cerrarlo.
+  timer=setTimeout(showAd,60000);
 })();
-
 </script>
 
 
@@ -8426,6 +8474,29 @@ section.ils-media.ils-community-refresh{background:linear-gradient(135deg,#173f3
 @media(max-width:760px){.header .nav-links{background:rgba(20,57,49,.99)!important;border-top:1px solid #d8c9a555!important}}
 </style>
 
+<script>
+(function(){
+  document.addEventListener('click',function(event){
+    const link=event.target.closest('a[href*="wa.me/"]');
+    if(!link||!window.ilsTrack)return;
+    const isAdvertiser=link.hasAttribute('data-ils-advertiser-contact');
+    window.ilsTrack(isAdvertiser?'advertiser_whatsapp_click':'whatsapp_click',{link_url:link.href,link_text:(link.innerText||'').trim().slice(0,100)});
+  });
+})();
+</script>
+
+
+<style id="ils-fix-ad-overlay-blur">
+/* Corrección: el anuncio lateral no debe desenfocar ni oscurecer toda la web. */
+.ils-ad-overlay{
+  background:transparent!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+  pointer-events:none!important;
+}
+.ils-ad-overlay.show{pointer-events:none!important}
+.ils-ad-overlay .ils-ad-box{pointer-events:auto!important}
+</style>
 </body>
 
 </html>
