@@ -5868,13 +5868,15 @@ function updateModal(){
   full.textContent=description;
   full.classList.remove('ils-desc-expanded');
   full.hidden=true;
+  desc.hidden=false;
   $('#descriptionToggle').hidden=description.length<=360;
-  $('#descriptionToggle').textContent='Ver descripción completa';
+  $('#descriptionToggle').textContent='Ver más';
   $('#descriptionToggle').onclick=()=>{
     const expanded=full.hidden;
     full.hidden=!expanded;
+    full.classList.toggle('ils-desc-expanded',expanded);
     desc.hidden=expanded;
-    $('#descriptionToggle').textContent=expanded?'Mostrar menos':'Ver descripción completa';
+    $('#descriptionToggle').textContent=expanded?'Ver menos':'Ver más';
   };
   $('#modalHistory').textContent=p.history||'';
   const facts=ilsPropertyFacts(p);
@@ -7774,7 +7776,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 #propertyModal .ils-property-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin:24px 0}
 #propertyModal .ils-fact{display:flex;align-items:center;gap:10px;padding:13px;border:1px solid #e9e9e9;border-radius:13px;min-width:0}
 #propertyModal .ils-fact>span{font-size:21px}#propertyModal .ils-fact b,#propertyModal .ils-fact small{display:block}#propertyModal .ils-fact b{font-size:14px;color:#242424}#propertyModal .ils-fact small{font-size:11px;color:#777;margin-top:3px}
-#propertyModal .ils-description-wrap{margin:18px 0 24px}#propertyModal #modalDescriptionFull{display:none}#propertyModal #modalDescriptionFull.ils-desc-expanded{display:block}#propertyModal .ils-description-toggle{border:0;background:none;padding:8px 0;color:#222;font-weight:700;text-decoration:underline;cursor:pointer}
+#propertyModal .ils-description-wrap{margin:18px 0 24px}#propertyModal #modalDescriptionFull{display:block!important}#propertyModal #modalDescriptionFull[hidden]{display:none!important}#propertyModal #modalDescriptionFull.ils-desc-expanded{display:block!important}#propertyModal .ils-description-toggle{border:0;background:none;padding:8px 0;color:#222;font-weight:700;text-decoration:underline;cursor:pointer}
 #propertyModal #modalWhatsApp{display:flex!important;width:fit-content;max-width:100%;padding:15px 24px!important;border-radius:12px!important;margin:20px 0 8px!important;font-weight:700!important}
 #propertyModal .ils-similar-section{border-top:1px solid #eee;padding:26px clamp(20px,5vw,54px) 35px}
 #propertyModal .ils-similar-heading span{font-size:10px;letter-spacing:.2em;color:#9a7b43;font-weight:800}#propertyModal .ils-similar-heading h3{font-size:23px;margin:6px 0;color:#202124}#propertyModal .ils-similar-heading p{font-size:13px;color:#777;margin:0 0 18px}
