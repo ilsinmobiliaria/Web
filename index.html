@@ -6656,7 +6656,7 @@ $('#ilsAccountLink')?.addEventListener('click',async e=>{e.preventDefault();open
 $('#ilsFavoritesLink')?.addEventListener('click',async e=>{e.preventDefault();openIlsAccount();await ilsShowProfile();});
 $('#ilsAccountClose')?.addEventListener('click',closeIlsAccount);ilsAccountOverlay?.addEventListener('click',e=>{if(e.target===ilsAccountOverlay)closeIlsAccount();});
 $('#ilsAuthToggle')?.addEventListener('click',()=>ilsAuthMode($('#ilsAuthForm').dataset.mode!=='register'));
-$('#ilsAuthForm')?.addEventListener('submit',async e=>{e.preventDefault();const mode=$('#ilsAuthForm').dataset.mode,email=$('#ilsAuthEmail').value.trim(),password=$('#ilsAuthPassword').value,btn=$('#ilsAuthSubmit');btn.disabled=true;btn.textContent='Procesando…';try{if(mode==='register'){const full_name=$('#ilsAuthName').value.trim(),phone=$('#ilsAuthPhone').value.trim();const {data,error}=await usersDb.auth.signUp({email,password,options:{data:{full_name,phone},emailRedirectTo:location.origin+location.pathname}});if(error)throw error;if(data.session&&data.user){const {error:pe}=await usersDb.from('profiles').upsert({id:data.user.id,full_name,phone,updated_at:new Date().toISOString()},{onConflict:'id'});if(pe)console.error(pe);}ilsMsg('#ilsAuthMessage','Registro realizado. Confirma tu correo electrónico y luego inicia sesión.');}else{const {error}=await usersDb.auth.signInWithPassword({email,password});if(error)throw error;ilsMsg('#ilsAuthMessage','Sesión iniciada.');await ilsShowProfile();}}catch(err){console.error(err);ilsMsg('#ilsAuthMessage',err.message||'No se pudo completar la operación.',true);}finally{btn.disabled=false;btn.textContent=mode==='register'?'Crear cuenta':'Iniciar sesión';}});
+$('#ilsAuthForm')?.addEventListener('submit',async e=>{e.preventDefault();const mode=$('#ilsAuthForm').dataset.mode,email=$('#ilsAuthEmail').value.trim(),password=$('#ilsAuthPassword').value,btn=$('#ilsAuthSubmit');btn.disabled=true;btn.textContent='Procesando…';try{if(mode==='register'){const full_name=$('#ilsAuthName').value.trim(),phone=$('#ilsAuthPhone').value.trim();const {data,error}=await usersDb.auth.signUp({email,password,options:{data:{full_name,phone},emailRedirectTo:location.origin+location.pathname}});if(error)throw error;if(data.session&&data.user){const {error:pe}=await usersDb.from('profiles').upsert({id:data.user.id,full_name,phone,updated_at:new Date().toISOString()},{onConflict:'id'});if(pe)console.error(pe);}ilsMsg('#ilsAuthMessage','Registro realizado. Confirma tu correo electrónico y luego inicia sesión.');}else{const {error}=await usersDb.auth.signInWithPassword({email,password});if(error)throw error;ilsMsg('#ilsAuthMessage','Sesión iniciada.');await ilsShowProfile();}}catch(err){console.error('ILS Auth:',err);const networkError=err instanceof TypeError&&/fetch/i.test(err.message||'');ilsMsg('#ilsAuthMessage',networkError?'No se pudo conectar con el servidor de cuentas. Verifica que el proyecto Supabase de usuarios esté activo y que la conexión a internet funcione.':(err.message||'No se pudo completar la operación.'),true);}finally{btn.disabled=false;btn.textContent=mode==='register'?'Crear cuenta':'Iniciar sesión';}});
 $('#ilsForgotPassword')?.addEventListener('click',async()=>{const email=$('#ilsAuthEmail').value.trim();if(!email){ilsMsg('#ilsAuthMessage','Escribe tu correo primero.',true);return;}const {error}=await usersDb.auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});ilsMsg('#ilsAuthMessage',error?.message||'Si el correo está registrado, recibirás instrucciones.',!!error);});
 $('#ilsProfileForm')?.addEventListener('submit',async e=>{e.preventDefault();if(!ilsCurrentUser)return;const row={id:ilsCurrentUser.id,full_name:$('#ilsProfileName').value.trim(),phone:$('#ilsProfilePhone').value.trim(),avatar_url:$('#ilsProfileAvatar').value.trim()||null,updated_at:new Date().toISOString()};const {error}=await usersDb.from('profiles').upsert(row,{onConflict:'id'});ilsMsg('#ilsProfileMessage',error?.message||'Perfil actualizado correctamente.',!!error);});
 $('#ilsSignOut')?.addEventListener('click',async()=>{const {error}=await usersDb.auth.signOut();if(error){ilsMsg('#ilsProfileMessage',error.message,true);return;}closeIlsAccount();$('#ilsAuthView').hidden=false;$('#ilsProfileView').hidden=true;showToast('Sesión cerrada.');});
@@ -7041,11 +7041,16 @@ async function init(){
 
   setupReveal();
 
-
-
-
-
-  await ilsInitAuth();
+  // Auth es independiente del catálogo: un fallo de conexión no debe bloquear la web.
+  try {
+    await ilsInitAuth();
+  } catch (authError) {
+    console.error('ILS Auth no pudo inicializarse:', authError);
+    ilsCurrentUser = null;
+    ilsFavoriteIds.clear();
+    updateIlsNav();
+    ilsMsg('#ilsAuthMessage', 'No se pudo conectar con el servicio de cuentas. Comprueba que el proyecto de usuarios de ILS esté activo e inténtalo de nuevo.', true);
+  }
 
   await loadProperties();
   renderFavoriteList();
