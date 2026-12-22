@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Confirma tu correo electrónico y disfruta de ILS Inmobiliaria. Propiedades exclusivas en Cuba.">
+
+  <title>Correo confirmado | ILS Inmobiliaria</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'DM Sans', sans-serif;
+      color: #fff;
+      background:
+        linear-gradient(rgba(8, 10, 12, .78), rgba(8, 10, 12, .88)),
+        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=85')
+        center/cover fixed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 550px;
+      text-align: center;
+      background: rgba(15, 17, 18, .88);
+      border: 1px solid rgba(212, 175, 55, .35);
+      border-radius: 22px;
+      padding: 48px 35px;
+      backdrop-filter: blur(15px);
+      box-shadow: 0 25px 80px rgba(0,0,0,.4);
+      animation: appear .8s ease;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 34px;
+      letter-spacing: 5px;
+      color: #d7b75b;
+      font-weight: 700;
+    }
+
+    .subtitle {
+      font-size: 11px;
+      letter-spacing: 4px;
+      color: #aaa;
+      margin-top: 5px;
+      text-transform: uppercase;
+    }
+
+    .check {
+      width: 88px;
+      height: 88px;
+      margin: 35px auto 25px;
+      border-radius: 50%;
+      background: rgba(212, 175, 55, .12);
+      border: 2px solid #d7b75b;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #e4c66e;
+      font-size: 45px;
+      animation: pop .7s ease .2s both;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(29px, 6vw, 39px);
+      line-height: 1.2;
+      margin-bottom: 17px;
+      font-weight: 600;
+    }
+
+    .gold {
+      color: #d7b75b;
+    }
+
+    .description {
+      color: #c6c6c6;
+      line-height: 1.8;
+      font-size: 15px;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: block;
+      width: 100%;
+      text-decoration: none;
+      padding: 16px 20px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: .3s;
+      margin-top: 13px;
+    }
+
+    .primary {
+      background: linear-gradient(135deg, #d9bd68, #b9953e);
+      color: #171717;
+    }
+
+    .primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(215,183,91,.25);
+    }
+
+    .secondary {
+      border: 1px solid rgba(215,183,91,.6);
+      color: #e4c66e;
+    }
+
+    .secondary:hover {
+      background: rgba(215,183,91,.1);
+    }
+
+    .contact {
+      margin-top: 32px;
+      padding-top: 23px;
+      border-top: 1px solid rgba(255,255,255,.12);
+    }
+
+    .contact p {
+      font-size: 12px;
+      color: #999;
+      margin-bottom: 12px;
+    }
+
+    .phones {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .phones a {
+      color: #d7b75b;
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    footer {
+      margin-top: 30px;
+      color: #777;
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pop {
+      from { transform: scale(.5); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @media(max-width: 480px) {
+      .container { padding: 38px 23px; }
+      .logo { font-size: 29px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <div class="logo">ILS</div>
+    <div class="subtitle">Inmobiliaria · Real Estate</div>
+
+    <div class="check">✓</div>
+
+    <h1>¡Correo electrónico <span class="gold">confirmado!</span></h1>
+
+    <p class="description">
+      ¡Bienvenido a ILS Inmobiliaria!
+      Tu dirección de correo electrónico ha sido confirmada.
+      Ya puedes disfrutar de nuestra plataforma, descubrir propiedades
+      exclusivas y guardar tus favoritas.
+    </p>
+
+    <a class="button primary"
+       href="https://ilsinmobiliariaweb.com/">
+       ENTRAR A ILS INMOBILIARIA →
+    </a>
+
+    <a class="button secondary"
+       href="https://wa.me/5356939025">
+       CONTACTAR CON NUESTRO EQUIPO
+    </a>
+
+    <div class="contact">
+      <p>Estamos aquí para ayudarte</p>
+
+      <div class="phones">
+        <a href="tel:+5356939025">+53 56939025</a>
+        <a href="tel:+5353061298">+53 53061298</a>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 ILS INMOBILIARIA · PROPIEDADES EXCLUSIVAS
+    </footer>
+
+  </main>
+
+</body>
+</html>
